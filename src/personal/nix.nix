@@ -1,7 +1,7 @@
 {
   buildMachines = [
     {
-      hostName = "aarch64.nixos.community";
+      hostName = "aarch64-build-box.nix-community.org";
       maxJobs = 64;
       sshKey = "/root/.ssh/aarch64-build-box";
       sshUser = "figsoda";
