@@ -3,18 +3,18 @@
 {
   fontconfig = {
     defaultFonts = {
-      emoji = [ "Noto Color Emoji" ];
+      emoji = [ "Twitter Color Emoji" ];
       monospace = [
         "JetBrainsMono Nerd Font"
         "Cascadia Code"
         "Sarasa Mono SC"
       ];
       sansSerif = [
-        "Arimo Nerd Font"
+        "IBM Plex Sans"
         "Sarasa Gothic SC"
       ];
       serif = [
-        "Arimo Nerd Font"
+        "IBM Plex Sans"
         "Sarasa Gothic SC"
       ];
     };
@@ -22,8 +22,9 @@
   };
   packages = with pkgs; [
     cascadia-code
-    nerd-fonts.arimo
+    ibm-plex.sans-variable
     nerd-fonts.jetbrains-mono
     sarasa-gothic
+    twitter-color-emoji
   ];
 }
