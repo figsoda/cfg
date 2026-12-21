@@ -19,8 +19,8 @@ nn <m-up> <cmd>move -2<cr>
 nn <s-tab> <cmd>BufferLineCyclePrev<cr>
 nn <space>/ <cmd>Telescope live_grep<cr>
 nn <space>fc <cmd>!@rust@/bin/cargo fmt<cr>
-nn <space>fl <cmd>!@fd@/bin/fd -H '.lua$' -x @stylua@/bin/stylua<cr>
-nn <space>fn <cmd>!@fd@/bin/fd -H '.nix$' -x @nixfmt@/bin/nixfmt<cr>
+nn <space>fl <cmd>!@fd@/bin/fd -He lua -x @stylua@/bin/stylua<cr>
+nn <space>fn <cmd>!@fd@/bin/fd -He nix -x @nixfmt@/bin/nixfmt<cr>
 nn <space>gB <cmd>Telescope git_bcommits<cr>
 nn <space>gN <cmd>T git absorb -r<cr>
 nn <space>gS <cmd>Telescope git_stash<cr>

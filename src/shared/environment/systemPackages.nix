@@ -24,7 +24,6 @@ builtins.attrValues root.pkgs
   ghostty
   git-absorb
   gnumake
-  heroic
   hurl
   hyprlock
   imv

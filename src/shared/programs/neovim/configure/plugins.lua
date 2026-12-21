@@ -81,7 +81,7 @@ require("bufferline").setup({
   options = {
     custom_filter = function(n)
       return api.nvim_buf_get_name(n) ~= ""
-        and api.nvim_buf_get_option(n, "buftype") ~= "terminal"
+        and api.nvim_get_option_value("buftype", { buf = n }) ~= "terminal"
     end,
     diagnostics = "nvim_lsp",
     show_close_icon = false,
@@ -133,7 +133,6 @@ cmp.setup({
 
 cmp.setup.cmdline("/", {
   sources = {
-    { name = "nvim_lsp_document_symbol" },
     { name = "buffer" },
   },
 })
@@ -514,7 +513,7 @@ neo_tree.setup({
     commands = {
       system_open = function(state)
         local path = state.tree:get_node():get_id()
-        vim.loop.spawn(
+        vim.uv.spawn(
           "@xdg_utils@/bin/xdg-open",
           { args = { path } },
           function(code)

@@ -144,7 +144,7 @@ api.nvim_create_autocmd("TermClose", {
 
 api.nvim_create_autocmd("TextYankPost", {
   callback = function()
-    vim.highlight.on_yank()
+    vim.hl.hl_op()
   end,
 })
 
@@ -258,7 +258,6 @@ api.nvim_create_autocmd("FileType", {
     map(mode, "[M", move("goto_previous_end", "@function.outer"))
 
     local mode = { "o", "x" }
-    map(mode, "[M", select("@function.outer"))
     map(mode, "ab", select("@block.outer"))
     map(mode, "ib", select("@block.inner"))
     map(mode, "ac", select("@class.outer"))

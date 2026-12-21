@@ -40,7 +40,7 @@
   gr = "git reset";
   grb = "git rebase";
   gre = "git restore";
-  gro = "git reabse --onto";
+  gro = "git rebase --onto";
   gs = "git status";
   gs- = "git switch -";
   gsC = " git switch -C";
